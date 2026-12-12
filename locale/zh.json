@@ -1,0 +1,1 @@
+{"meta":{"title":"生图工作台","description":"在设置 → 生图模型填写 HTTPS 地址和密钥，拉取并勾选兼容 OpenAI Images 的模型，指定默认项。image_models 只查本地名单，image_create 调用服务生图，可能计费。"}}

@@ -1,0 +1,51 @@
+{
+  "name": "@pengggxp/dsh-image-desk",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "settings.js",
+    "api.js",
+    "tools.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-connection"
+      ]
+    }
+  },
+  "description": "Select OpenAI-compatible image models and generate images in DeepSeek Harness conversations.",
+  "license": "MIT",
+  "author": "pengGgxp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pengGgxp/dsh-image-desk.git"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "image-generation"
+  ],
+  "scripts": {
+    "test": "node --test"
+  }
+}

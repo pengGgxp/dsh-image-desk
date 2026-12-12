@@ -1,0 +1,4 @@
+- insert:
+    - id: image-desk
+      name: '@pengggxp/dsh-image-desk'
+      config: {}
